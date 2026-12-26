@@ -1,0 +1,58 @@
+{
+  "contents": "Contents:",
+  "files": {
+    "about": "about-me",
+    "working": "working-with-me",
+    "voice": "my-voice",
+    "start": "start-here",
+    "retired": "retired",
+    "protocol": "writing-protocol"
+  },
+  "files_free": {
+    "about": "About me",
+    "working": "Working with me",
+    "voice": "My voice",
+    "start": "Start here",
+    "retired": "Retired",
+    "protocol": "Writing protocol"
+  },
+  "folders": {
+    "knowledge": "knowledge",
+    "inbox": "inbox",
+    "archive": "archive",
+    "voice": "voice",
+    "setup": "setup",
+    "journal": "journal"
+  },
+  "up": "Up",
+  "none": "Nothing recorded yet.",
+  "empty": "Nothing here yet.",
+  "naming_hyphens": "Folders and files: lowercase, words joined by hyphens, no spaces.",
+  "naming_free": "Folders and files: clear normal names. Spaces are fine.",
+  "inbox_on-request": "The inbox is processed when you hear \"process my inbox\".",
+  "inbox_nightly": "The inbox is processed every night.",
+  "inbox_weekly": "The inbox is processed once a week.",
+  "update_on-request": "The full update runs when you hear \"update {{os}}\".",
+  "update_nightly": "The full update runs every night.",
+  "update_weekly": "The full update runs once a week.",
+  "private_note": ", or anything inside {list}",
+  "private_index": "Claude does not open this folder.",
+  "protocol_line": "\nFor published pieces also read [the writing protocol]({file}.md).",
+  "desc_inbox": "Drop anything here: articles, documents, photos, ideas. It gets filed into the right note.",
+  "desc_archive": "Old material, kept in case it is needed. Nothing is deleted.",
+  "desc_journal": "One note per month with what {{user}} did, decided and learned.",
+  "desc_voice": "How {{user}} writes and likes to work.",
+  "desc_setup": "How this system works.",
+  "notes": "Notes",
+  "communication": "Plain language, short answers.",
+  "when_stuck": "Try two or three ways first, then stop and ask.",
+  "locale": "Answer in the language {{user}} writes in.",
+  "folders_free": {
+    "knowledge": "knowledge",
+    "inbox": "inbox",
+    "archive": "archive",
+    "voice": "voice",
+    "setup": "setup",
+    "journal": "journal"
+  }
+}

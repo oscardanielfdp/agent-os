@@ -1,0 +1,9 @@
+{
+  "name": "agent-os",
+  "displayName": "Agent OS",
+  "version": "1.0.0",
+  "description": "Your own second brain, run by Claude. A guided setup interviews you, builds a folder system shaped to your work, and sets up Obsidian so you can see it. A maintenance pass keeps it in order. No technical knowledge needed.",
+  "author": { "name": "Oscar" },
+  "license": "MIT",
+  "keywords": ["second brain", "knowledge base", "organization", "obsidian", "agent os"]
+}

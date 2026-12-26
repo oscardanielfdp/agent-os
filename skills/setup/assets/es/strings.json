@@ -1,0 +1,58 @@
+{
+  "contents": "Contenido:",
+  "files": {
+    "about": "sobre-mi",
+    "working": "como-trabajar-conmigo",
+    "voice": "mi-voz",
+    "start": "empieza-aqui",
+    "retired": "retirados",
+    "protocol": "protocolo-de-escritura"
+  },
+  "files_free": {
+    "about": "Sobre mí",
+    "working": "Cómo trabajar conmigo",
+    "voice": "Mi voz",
+    "start": "Empieza aquí",
+    "retired": "Retirados",
+    "protocol": "Protocolo de escritura"
+  },
+  "folders": {
+    "knowledge": "conocimiento",
+    "inbox": "bandeja",
+    "archive": "archivo",
+    "voice": "voz",
+    "setup": "configuracion",
+    "journal": "diario"
+  },
+  "up": "Arriba",
+  "none": "Nada registrado todavía.",
+  "empty": "Aún no hay nada aquí.",
+  "naming_hyphens": "Carpetas y archivos: en minúsculas, palabras unidas con guiones, sin espacios ni tildes.",
+  "naming_free": "Carpetas y archivos: nombres normales y claros. Se permiten espacios.",
+  "inbox_on-request": "La bandeja se procesa al pedir \"procesa mi bandeja\".",
+  "inbox_nightly": "La bandeja se procesa cada noche.",
+  "inbox_weekly": "La bandeja se procesa una vez por semana.",
+  "update_on-request": "La actualización completa se hace al pedir \"actualiza {{os}}\".",
+  "update_nightly": "La actualización completa se hace cada noche.",
+  "update_weekly": "La actualización completa se hace una vez por semana.",
+  "private_note": ", ni nada dentro de {list}",
+  "private_index": "Claude no abre esta carpeta.",
+  "protocol_line": "\nPara lo que se publica, lee también [el protocolo de escritura]({file}.md).",
+  "desc_inbox": "Deja aquí cualquier cosa: artículos, documentos, fotos, ideas. Después queda ordenada en la nota correcta.",
+  "desc_archive": "Material antiguo, guardado por si hace falta. Nada se borra.",
+  "desc_journal": "Una nota por mes con lo que {{user}} hizo, decidió y aprendió.",
+  "desc_voice": "Cómo escribe y cómo le gusta trabajar a {{user}}.",
+  "desc_setup": "Cómo funciona este sistema.",
+  "notes": "Notas",
+  "communication": "Lenguaje simple, respuestas cortas.",
+  "when_stuck": "Prueba dos o tres caminos primero, luego detente y pregunta.",
+  "locale": "Responde en el idioma en que escribe {{user}}.",
+  "folders_free": {
+    "knowledge": "conocimiento",
+    "inbox": "bandeja",
+    "archive": "archivo",
+    "voice": "voz",
+    "setup": "configuración",
+    "journal": "diario"
+  }
+}

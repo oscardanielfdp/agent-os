@@ -1,0 +1,13 @@
+{
+  "description": "At the start of a session, gives Claude a short note so it can offer the Agent OS setup or resume it. Prints one text file. Changes nothing, sends nothing.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          { "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.md\"", "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}

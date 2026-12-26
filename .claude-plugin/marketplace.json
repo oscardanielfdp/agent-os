@@ -1,0 +1,12 @@
+{
+  "name": "agent-os",
+  "description": "Agent OS: a personal second brain that Claude builds with you and keeps in order.",
+  "owner": { "name": "Oscar" },
+  "plugins": [
+    {
+      "name": "agent-os",
+      "source": "./",
+      "description": "Guided setup of a personal second brain, with Obsidian to browse it and a maintenance pass to keep it in order."
+    }
+  ]
+}
